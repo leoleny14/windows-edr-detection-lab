@@ -192,7 +192,7 @@ Evidence includes:
 - Sysmon event search results.
 - Individual detection validation evidence.
 
-See [`Evidences`](screenshots/evidences.md).
+See [`Evidences`](screenshots/).
 
 ## 8. Skills Demonstrated
 
