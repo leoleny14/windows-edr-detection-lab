@@ -122,7 +122,7 @@ Individual detection documentation will include:
 - Limitations and possible false positives
 - Potential improvements
 
-See the [`detections/`](detections/) directory for individual detection documentation.
+See the [`detection-catalog`](docs/detection-catalog.md) directory for individual detection documentation.
 
 ## 4. Alert Configuration and Validation
 
@@ -179,18 +179,17 @@ Examples include:
 
 The objective was to verify that the expected endpoint telemetry reached Splunk and that the corresponding searches and alerts could identify the test activity.
 
-Validation results and supporting screenshots will be documented in this repository.
+The validation and evidence are already published.
 
 ## 7. Screenshots and Evidence
 
 Screenshots are organized to provide visual evidence of the lab configuration and operation.
 
-Planned evidence includes:
+Evidence includes:
 
 - Overall Splunk detection dashboard.
 - Triggered Alerts interface.
 - Sysmon event search results.
-- Detection rule configuration.
 - Individual detection validation evidence.
 
 See [`screenshots/`](screenshots/).
@@ -259,10 +258,7 @@ Future changes will be documented as the project evolves.
 windows-edr-detection-lab/
 ├── README.md
 ├── docs/
-├── detections/
-├── dashboards/
-├── screenshots/
-└── reports/
+└── screenshots/
 ```
 
 See the individual directories for technical documentation, detection logic, screenshots, and investigation reports as they are added.
