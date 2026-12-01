@@ -19,7 +19,7 @@ The virtual environment uses two network connections:
 
 Lab network addresses observed during setup:
 
-| Component | IP Address |
+| Component | Network Role |
 |---|---|
 | Kali Linux host-only interface | `Virtualization host` |
 | Ubuntu Splunk server | `Splunk Enterprise server` |
