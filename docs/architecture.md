@@ -17,15 +17,13 @@ The virtual environment uses two network connections:
 - **Host-only network:** Allows communication between the host and the virtual machines.
 - **NAT:** Provides internet access to the virtual machines when required.
 
-Lab network addresses observed during setup:
+Network roles:
 
 | Component | Network Role |
 |---|---|
 | Kali Linux host-only interface | `Virtualization host` |
 | Ubuntu Splunk server | `Splunk Enterprise server` |
 | Windows 11 endpoint | `Monitored endpoint` |
-
-The Windows endpoint address may change depending on the virtual network configuration.
 
 ## 3. Data Collection and Forwarding
 
